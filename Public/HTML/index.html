@@ -1,0 +1,787 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="theme-color" content="#0d6efd" />
+
+    <title>Hemal Shah Clinic | Family Health Care | Mumbai</title>
+
+    <meta
+      name="description"
+      content="Hemal Shah Clinic provides trusted family healthcare, preventive care, diabetes management, blood pressure care, health checkups and online consultation."
+    />
+
+    <meta
+      name="keywords"
+      content="Hemal Shah Clinic, Dr Hemal Shah, Family Physician, Family Doctor, Doctor Mumbai, Healthcare Clinic, Medical Consultation, Health Checkup, Diabetes Care, Blood Pressure Care, Online Consultation"
+    />
+
+    <meta name="author" content="Hemal Shah Clinic" />
+
+    <meta name="robots" content="index, follow" />
+
+    <meta name="googlebot" content="index, follow" />
+
+    <link rel="canonical" href="index.html" />
+
+    <!-- ================= OPEN GRAPH ================= -->
+
+    <meta property="og:type" content="website" />
+
+    <meta
+      property="og:title"
+      content="Hemal Shah Clinic | Family Health Care"
+    />
+
+    <meta
+      property="og:description"
+      content="Trusted family healthcare, preventive care, health checkups and online consultation."
+    />
+
+    <meta property="og:image" content="Images/Clinic.jpg" />
+
+    <meta property="og:url" content="index.html" />
+
+    <meta property="og:site_name" content="Hemal Shah Clinic" />
+
+    <!-- ================= TWITTER CARD ================= -->
+
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <meta
+      name="twitter:title"
+      content="Hemal Shah Clinic | Family Health Care"
+    />
+
+    <meta
+      name="twitter:description"
+      content="Trusted family healthcare, preventive care, health checkups and online consultation."
+    />
+
+    <meta name="twitter:image" content="Images/Clinic.jpg" />
+
+    <!-- ================= FAVICON ================= -->
+
+    <link rel="icon" type="image/png" href="../Images/Logo.png" />
+
+    <!-- ================= BOOTSTRAP ================= -->
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- ================= BOOTSTRAP ICONS ================= -->
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <!-- ================= CUSTOM CSS ================= -->
+
+    <link rel="stylesheet" href="css/Style.css" />
+
+    <!-- ================= CUSTOM PAGE CSS ================= -->
+
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        overflow-x: hidden;
+      }
+
+      .hero {
+        height: 520px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .hero img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        filter: brightness(55%);
+      }
+
+      .hero-content {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: white;
+        text-align: center;
+        width: 90%;
+        max-width: 1000px;
+      }
+
+      .hero-content h1 {
+        font-size: 45px;
+        font-weight: 700;
+        line-height: 1.2;
+      }
+
+      .hero-content p {
+        line-height: 1.6;
+      }
+
+      .service-card {
+        border: none;
+        border-radius: 15px;
+        transition:
+          transform 0.3s ease,
+          box-shadow 0.3s ease;
+        overflow: hidden;
+      }
+
+      .service-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12) !important;
+      }
+
+      .service-image {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        display: block;
+        border-radius: 12px;
+      }
+
+      .review-card {
+        border-radius: 15px;
+      }
+
+      .review-card p {
+        line-height: 1.7;
+      }
+
+      .whatsapp-float {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: #25d366;
+        color: white;
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 30px;
+        text-decoration: none;
+        z-index: 1000;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+        transition:
+          transform 0.3s ease,
+          background 0.3s ease;
+      }
+
+      .whatsapp-float:hover {
+        color: white;
+        background: #20bd5a;
+        transform: scale(1.08);
+      }
+
+      .quick-contact {
+        font-size: 14px;
+      }
+
+      .clinic-logo {
+        max-width: 120px;
+        height: auto;
+      }
+
+      .nav-link {
+        transition: 0.2s ease;
+      }
+
+      .nav-link:hover {
+        opacity: 0.85;
+      }
+
+      .appointment-btn {
+        min-width: 180px;
+      }
+
+      .footer-link {
+        color: white;
+        text-decoration: none;
+      }
+
+      .footer-link:hover {
+        text-decoration: underline;
+      }
+
+      /* Accessibility */
+
+      a:focus-visible,
+      button:focus-visible {
+        outline: 3px solid #ffc107;
+        outline-offset: 3px;
+      }
+
+      @media (max-width: 768px) {
+        .hero {
+          height: 450px;
+        }
+
+        .hero-content {
+          width: 92%;
+        }
+
+        .hero-content h1 {
+          font-size: 32px;
+        }
+
+        .hero-content p {
+          font-size: 16px !important;
+        }
+
+        .clinic-logo {
+          max-width: 100px;
+        }
+
+        .whatsapp-float {
+          width: 55px;
+          height: 55px;
+          font-size: 27px;
+          bottom: 15px;
+          right: 15px;
+        }
+      }
+
+      @media (max-width: 576px) {
+        .hero {
+          height: 430px;
+        }
+
+        .hero-content h1 {
+          font-size: 28px;
+        }
+
+        .hero-content p {
+          font-size: 15px !important;
+        }
+
+        .hero-content .btn {
+          width: 100%;
+          max-width: 280px;
+        }
+      }
+    </style>
+
+    <!-- ================= STRUCTURED DATA ================= -->
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MedicalClinic",
+        "name": "Hemal Shah Clinic",
+        "description": "Family healthcare clinic providing preventive care, health checkups, diabetes management, blood pressure care and online consultation.",
+        "image": "Images/Clinic.jpg",
+        "logo": "Images/Logo.png",
+        "telephone": "+91 98690 66447",
+        "url": "index.html",
+        "sameAs": ["https://www.instagram.com/healthywithdrhemal"],
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "10:00",
+            "closes": "13:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "18:00",
+            "closes": "22:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Sunday"],
+            "opens": "11:00",
+            "closes": "13:00"
+          }
+        ]
+      }
+    </script>
+  </head>
+
+  <body>
+    <!-- ================= HEADER ================= -->
+
+    <header class="bg-primary text-white shadow py-3">
+      <div class="container">
+        <div class="row align-items-center">
+          <!-- LOGO -->
+
+          <div class="col-lg-2 col-md-3 text-center mb-3 mb-md-0">
+            <a href="index.html" aria-label="Hemal Shah Clinic Home">
+              <img
+                src="../Images/Logo.png"
+                alt="Hemal Shah Clinic Logo"
+                class="img-fluid clinic-logo"
+                width="120"
+                height="120"
+                loading="eager"
+              />
+            </a>
+          </div>
+
+          <!-- CLINIC NAME -->
+
+          <div class="col-lg-7 col-md-6 text-center">
+            <h1 class="fw-bold h2 mb-1">Hemal Shah Clinic</h1>
+
+            <h5 class="mb-2">Family Health Care</h5>
+
+            <a
+              href="https://www.instagram.com/healthywithdrhemal"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-white text-decoration-none"
+              aria-label="Visit Hemal Shah Clinic Instagram page"
+            >
+              <i class="bi bi-instagram me-1"></i>
+
+              @healthywithdrhemal
+            </a>
+          </div>
+
+          <!-- TIMINGS -->
+
+          <div class="col-lg-3 col-md-3 text-center">
+            <h6 class="fw-bold">
+              <i class="bi bi-clock me-1"></i>
+
+              Clinic Timings
+            </h6>
+
+            <small>
+              Monday - Saturday
+
+              <br />
+
+              Morning : 10:00 AM - 1:30 PM
+
+              <br />
+
+              Evening : 6:00 PM - 10:30 PM
+
+              <br />
+
+              Sunday : 11:00 AM - 1:00 PM
+            </small>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav
+      class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top"
+      aria-label="Main navigation"
+    >
+      <div class="container">
+        <a class="navbar-brand d-lg-none fw-bold" href="index.html">
+          Hemal Shah Clinic
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div
+          class="collapse navbar-collapse justify-content-center"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a
+                class="nav-link active fw-bold"
+                aria-current="page"
+                href="index.html"
+              >
+                <i class="bi bi-house-door me-1"></i>
+
+                Home
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">
+                <i class="bi bi-person me-1"></i>
+
+                Doctor
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">
+                <i class="bi bi-heart-pulse me-1"></i>
+
+                Services
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="faq.html">
+                <i class="bi bi-question-circle me-1"></i>
+
+                FAQs
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">
+                <i class="bi bi-telephone me-1"></i>
+
+                Contact
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero" aria-label="Hemal Shah Clinic introduction">
+      <img
+        src="../Images/Clinic.jpg"
+        alt="Hemal Shah Clinic"
+        width="1920"
+        height="520"
+        loading="eager"
+      />
+
+      <div class="hero-content">
+        <h1>Trusted Healthcare With Care & Compassion</h1>
+
+        <p class="fs-5">
+          Your Family Physician for Complete Healthcare Solutions
+        </p>
+
+        <div class="d-flex justify-content-center gap-2 flex-wrap mt-3">
+          <a href="contact.html" class="btn btn-primary btn-lg appointment-btn">
+            <i class="bi bi-calendar-check me-2"></i>
+
+            Book Appointment
+          </a>
+
+          <a
+            href="https://wa.me/919869066447?text=Hello%20Hemal%20Shah%20Clinic%2C%20I%20would%20like%20to%20book%20an%20appointment"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-success btn-lg appointment-btn"
+          >
+            <i class="bi bi-whatsapp me-2"></i>
+
+            WhatsApp Us
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+
+    <section class="container py-5" aria-labelledby="services-heading">
+      <h2 id="services-heading" class="text-center fw-bold mb-5">
+        Our Services
+      </h2>
+
+      <div class="row g-4">
+        <!-- FAMILY HEALTHCARE -->
+
+        <div class="col-md-4">
+          <div class="card service-card shadow text-center p-3 h-100">
+
+            <i
+              class="bi bi-heart-pulse-fill fs-1 text-primary mt-3"
+              aria-hidden="true"
+            ></i>
+
+            <h5 class="mt-3">Family Healthcare</h5>
+
+            <p>Complete healthcare solutions for your family.</p>
+
+            <div class="mt-auto">
+              <a
+                href="services.html"
+                class="btn btn-outline-primary btn-sm"
+                aria-label="Learn more about family healthcare"
+              >
+                Learn More
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- HEALTH CHECKUPS -->
+
+        <div class="col-md-4">
+          <div class="card service-card shadow text-center p-3 h-100">
+
+            <i
+              class="bi bi-clipboard2-pulse fs-1 text-primary mt-3"
+              aria-hidden="true"
+            ></i>
+
+            <h5 class="mt-3">Health Checkups</h5>
+
+            <p>Preventive health checkups and diagnosis.</p>
+
+            <div class="mt-auto">
+              <a
+                href="services.html"
+                class="btn btn-outline-primary btn-sm"
+                aria-label="Learn more about health checkups"
+              >
+                Learn More
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ONLINE CONSULTATION -->
+
+        <div class="col-md-4">
+          <div class="card service-card shadow text-center p-3 h-100">
+            <i
+              class="bi bi-camera-video fs-1 text-primary mt-3"
+              aria-hidden="true"
+            ></i>
+
+            <h5 class="mt-3">Online Consultation</h5>
+
+            <p>Consult doctor from anywhere.</p>
+
+            <div class="mt-auto">
+              <a
+                href="contact.html"
+                class="btn btn-outline-primary btn-sm"
+                aria-label="Book an online consultation"
+              >
+                Book Consultation
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-4">
+        <a href="services.html" class="btn btn-primary px-5">
+          <i class="bi bi-grid me-2"></i>
+
+          View All Services
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= REVIEWS ================= -->
+
+    <section
+      class="container py-5 bg-light rounded"
+      aria-labelledby="reviews-heading"
+    >
+      <h2 id="reviews-heading" class="text-center fw-bold mb-5">
+        Patient Reviews ⭐
+      </h2>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card review-card shadow p-4 h-100">
+            <div class="text-warning mb-2" aria-label="5 out of 5 stars">
+              ★★★★★
+            </div>
+
+            <p>"Dr. Hemal has been our trusted family physician for years."</p>
+
+            <strong> – Roselyn Rebello </strong>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card review-card shadow p-4 h-100">
+            <div class="text-warning mb-2" aria-label="5 out of 5 stars">
+              ★★★★★
+            </div>
+
+            <p>"Excellent doctor. Explains everything clearly."</p>
+
+            <strong> – Shashikala Tawde </strong>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card review-card shadow p-4 h-100">
+            <div class="text-warning mb-2" aria-label="5 out of 5 stars">
+              ★★★★★
+            </div>
+
+            <p>"Very experienced and caring doctor."</p>
+
+            <strong> – Tanvi Kadam </strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-4">
+        <!--
+            IMPORTANT:
+
+            Replace the placeholder Google review URL below
+            with the actual Google Business review URL.
+        -->
+
+        <a
+          href="https://g.page/r/YOUR_REVIEW_LINK"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary"
+        >
+          <i class="bi bi-google me-2"></i>
+
+          View More Google Reviews
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="bg-dark text-white text-center py-4 mt-0">
+      <div class="container">
+        <h5>Hemal Shah Clinic</h5>
+
+        <p>Family Health Care</p>
+
+        <p class="quick-contact">
+          <i class="bi bi-whatsapp me-1"></i>
+
+          WhatsApp:
+
+          <a
+            href="https://wa.me/919869066447"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-link"
+          >
+            +91 98690 66447
+          </a>
+        </p>
+
+        <p class="quick-contact">
+          <i class="bi bi-telephone me-1"></i>
+
+          Call:
+
+          <a href="tel:+919869066447" class="footer-link"> +91 98690 66447 </a>
+        </p>
+
+        <p class="quick-contact">
+          <i class="bi bi-clock me-1"></i>
+
+          Monday - Saturday: 10:00 AM - 1:30 PM & 6:00 PM - 10:30 PM
+
+          <br />
+
+          Sunday: 11:00 AM - 1:00 PM
+        </p>
+
+        <div class="mt-3">
+          <a href="index.html" class="footer-link me-3"> Home </a>
+
+          <a href="about.html" class="footer-link me-3"> Doctor </a>
+
+          <a href="services.html" class="footer-link me-3"> Services </a>
+
+          <a href="faq.html" class="footer-link me-3"> FAQs </a>
+
+          <a href="contact.html" class="footer-link"> Contact </a>
+        </div>
+
+        <hr class="border-light w-50 mx-auto" />
+
+        <p class="mb-0">© 2026 Hemal Shah Clinic | All Rights Reserved</p>
+      </div>
+    </footer>
+
+    <!-- ================= WHATSAPP BUTTON ================= -->
+
+    <a
+      href="https://wa.me/919869066447?text=Hello%20Hemal%20Shah%20Clinic%2C%20I%20would%20like%20to%20book%20an%20appointment"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="whatsapp-float"
+      aria-label="Contact Hemal Shah Clinic on WhatsApp"
+      title="Chat with us on WhatsApp"
+    >
+      <i class="bi bi-whatsapp" aria-hidden="true"></i>
+    </a>
+
+    <!-- ================= BOOTSTRAP JS ================= -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- ================= CUSTOM JS ================= -->
+
+    <script src="JS/script.js" defer></script>
+
+    <!-- ================= NAVBAR MOBILE SCRIPT ================= -->
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const navLinks = document.querySelectorAll("#navbarNav .nav-link");
+
+        const navbarCollapse = document.getElementById("navbarNav");
+
+        navLinks.forEach(function (link) {
+          link.addEventListener("click", function () {
+            if (
+              window.innerWidth < 992 &&
+              navbarCollapse.classList.contains("show")
+            ) {
+              const collapse =
+                bootstrap.Collapse.getInstance(navbarCollapse) ||
+                new bootstrap.Collapse(navbarCollapse, {
+                  toggle: false,
+                });
+
+              collapse.hide();
+            }
+          });
+        });
+      });
+    </script>
+  </body>
+</html>

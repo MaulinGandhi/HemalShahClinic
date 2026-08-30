@@ -1,0 +1,358 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Admin Panel | Hemal Shah Clinic</title>
+
+    <!-- Bootstrap -->
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+
+    <link rel="stylesheet" href="../CSS/Style.css" />
+
+    <style>
+      body {
+        background: #f5f7fb;
+      }
+
+      .role-box {
+        background: #198754;
+        color: white;
+        padding: 8px 15px;
+        border-radius: 8px;
+        font-weight: bold;
+        display: inline-block;
+      }
+
+      .table {
+        background: white;
+      }
+
+      footer {
+        margin-top: 40px;
+      }
+    </style>
+
+  </head>
+
+  <body>
+    <!-- ================= HEADER ================= -->
+
+    <header class="bg-primary text-white shadow py-3">
+      <div class="container">
+        <div class="row align-items-center">
+          <!-- Logo -->
+
+          <div class="col-lg-2 col-md-3 text-center">
+            <img
+              src="../Images/Logo.png"
+              class="img-fluid"
+              style="max-width: 140px"
+              alt="Clinic Logo"
+            />
+          </div>
+
+          <!-- Clinic Name -->
+
+          <div class="col-lg-7 col-md-6 text-center">
+            <h1 class="fw-bold">Hemal Shah Clinic</h1>
+
+            <h5>Admin Dashboard</h5>
+
+            <a
+              href="https://www.instagram.com/healthywithdrhemal"
+              target="_blank"
+              class="text-white text-decoration-none"
+            >
+              📷 @healthywithdrhemal
+            </a>
+          </div>
+
+          <!-- Role -->
+
+          <div class="col-lg-3 text-center">
+            <div class="role-box mb-2">Role: <span id="userRole"></span></div>
+
+            <br />
+
+            <button class="btn btn-danger" onclick="logout()">Logout</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+      <div class="container">
+        <button
+          class="navbar-toggler ms-auto"
+          data-bs-toggle="collapse"
+          data-bs-target="#nav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-center" id="nav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html"> Home </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="about.html"> Doctor </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="services.html"> Services </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="appointment.html"> Appointment </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html"> Contact </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link active fw-bold" href="admin.html"> Admin </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ================= ADMIN PANEL ================= -->
+
+    <section class="container py-5">
+      <div class="row mb-4">
+
+    <div class="col-md-4 mb-3">
+
+        <div class="card shadow border-0 text-center">
+
+            <div class="card-body">
+
+                <h6 class="text-muted">
+                    Total Appointments
+                </h6>
+
+                <h2
+                    id="totalAppointments"
+                    class="text-primary fw-bold">
+
+                    0
+
+                </h2>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-4 mb-3">
+
+        <div class="card shadow border-0 text-center">
+
+            <div class="card-body">
+
+                <h6 class="text-muted">
+                    Today's Appointments
+                </h6>
+
+                <h2
+                    id="todayAppointments"
+                    class="text-success fw-bold">
+
+                    0
+
+                </h2>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-4 mb-3">
+
+        <div class="card shadow border-0 text-center">
+
+            <div class="card-body">
+
+                <h6 class="text-muted">
+                    Logged In As
+                </h6>
+
+                <h2
+                    id="loggedUser"
+                    class="text-danger fw-bold">
+
+                    -
+
+                </h2>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+    <h2 class="fw-bold text-center mb-3">
+    Appointment Management
+</h2>
+
+<p class="text-center text-muted mb-4">
+    Manage clinic appointments from one dashboard.
+</p>
+      <div class="row mb-3">
+
+    <div class="col-md-6">
+
+        <input
+            type="text"
+            id="searchInput"
+            class="form-control"
+            placeholder="🔍 Search by Name, Phone or Email"
+        >
+
+    </div>
+
+</div>
+      <div class="table-responsive">
+        <table class="table table-bordered table-hover shadow">
+          <thead class="table-primary">
+            <tr>
+              <th>ID</th>
+
+              <th>Name</th>
+
+              <th>Phone</th>
+
+              <th>Email</th>
+
+              <th>Date</th>
+
+              <th>Time</th>
+
+             <th>Message</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+          </thead>
+
+          <tbody id="tableBody">
+            <tr>
+              <td colspan="9" class="text-center">Loading appointments...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="bg-dark text-white text-center py-4">
+      <h5>Hemal Shah Clinic</h5>
+
+      <p>Family Health Care</p>
+
+      <p>
+        📞 Phone / WhatsApp :
+
+        <a href="https://wa.me/919869066447" target="_blank" class="text-white">
+          +91 98690 66447
+        </a>
+      </p>
+
+      <p>
+        📷 Instagram :
+
+        <a
+          href="https://www.instagram.com/healthywithdrhemal"
+          target="_blank"
+          class="text-white"
+        >
+          @healthywithdrhemal
+        </a>
+      </p>
+
+      <hr class="border-light w-50 mx-auto" />
+
+      <p>© 2026 Hemal Shah Clinic | All Rights Reserved</p>
+    </footer>
+
+    <!-- Edit Appointment Modal -->
+<div class="modal fade" id="editModal" tabindex="-1">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Edit Appointment</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <input type="hidden" id="editId">
+
+        <input type="text" id="editName" class="form-control mb-3" placeholder="Name">
+
+        <input type="text" id="editPhone" class="form-control mb-3" placeholder="Phone">
+
+        <input type="email" id="editEmail" class="form-control mb-3" placeholder="Email">
+
+        <input type="date" id="editDate" class="form-control mb-3">
+
+        <input type="time" id="editTime" class="form-control mb-3">
+
+        <textarea id="editMessage" class="form-control mb-3"></textarea>
+
+        <select id="editStatus" class="form-select">
+            <option value="Pending">Pending</option>
+            <option value="Approved">Approved</option>
+            <option value="Completed">Completed</option>
+            <option value="Cancelled">Cancelled</option>
+        </select>
+
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">
+            Close
+        </button>
+
+        <button class="btn btn-primary" onclick="saveAppointment()">
+            Save Changes
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+    <!-- JavaScript -->
+
+    <script src="../JS/script.js"></script>
+
+<script>
+document.getElementById("userRole").innerText =
+    localStorage.getItem("role") || "-";
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>
