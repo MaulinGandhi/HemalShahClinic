@@ -11,7 +11,7 @@ const helmet = require("helmet");
 
 const app = express();
 
-// ================= SECURITY =================
+
 
 // ================= SECURITY =================
 
@@ -158,6 +158,44 @@ app.get("/logout", (req, res) => {
 app.get("/", (req, res) => {
     res.sendFile(
         path.join(publicPath, "HTML", "index.html")
+    );
+});
+
+// ================= WEBSITE PAGES =================
+
+app.get("/Doctor.html", (req, res) => {
+    res.sendFile(
+        path.join(publicPath, "HTML", "Doctor.html")
+    );
+});
+
+app.get("/services.html", (req, res) => {
+    res.sendFile(
+        path.join(publicPath, "HTML", "services.html")
+    );
+});
+
+app.get("/faq.html", (req, res) => {
+    res.sendFile(
+        path.join(publicPath, "HTML", "faq.html")
+    );
+});
+
+app.get("/contact.html", (req, res) => {
+    res.sendFile(
+        path.join(publicPath, "HTML", "contact.html")
+    );
+});
+
+app.get("/Appointment.html", (req, res) => {
+    res.sendFile(
+        path.join(publicPath, "HTML", "Appointment.html")
+    );
+});
+
+app.get("/login.html", (req, res) => {
+    res.sendFile(
+        path.join(publicPath, "HTML", "login.html")
     );
 });
 
